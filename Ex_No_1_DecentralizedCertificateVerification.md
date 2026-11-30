@@ -30,6 +30,8 @@ return certificates[certHash];
 }
 ```
 # Expected Output:
+<img width="1920" height="1080" alt="Screenshot 2026-11-04 091908" src="https://github.com/user-attachments/assets/e11efa2f-126c-4373-9230-002763ff76c0" />
+
 ```
 ● When the university issues a certificate, it gets stored as a hash.
 ● A student or employer can verify the certificate by entering the details.
