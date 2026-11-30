@@ -42,4 +42,5 @@ High-Level Overview:
 ● Shows how blockchain can be used in education and credential verification.
 ```
 # Result:
+Thus, the experiment was successful.
 
